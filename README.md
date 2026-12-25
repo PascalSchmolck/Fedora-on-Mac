@@ -1,2 +1,10 @@
 # Fedora-on-Mac
-Fedora Linux Installation on Apple Macs
+Fedora Linux Installation on Apple Mac - 
+Get the Fedora 44 Workstation Live ISO from: https://fedoraproject.org/
+
+
+# Installation
+Start Apple Mac with USB-Stick inserted and **ALT**-key pressed during Boot-Up Sequence. Choose USB-Stick and proceed with the installation.
+
+## iMac9,1
+Only Fedora 44 Workstation (GNOME) Installation could be started from USB-Drive. Nevertheless the upgrade on Fedora 45 works without problems. But KDE on 44 and 45 did not work at all (Wayland vs. Graphics Card?!).
